@@ -8,11 +8,22 @@
 <br><br>
 
 ### 개발 환경
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/d55aceaa-0ace-4f30-beaa-171b56accef6"><br>
-- 주 언어: Javascript, React
-- 스타일: 순수 CSS
-- 코드 포맷팅: Prettier, ESLint(에어비앤비의 규칙을 기반으로 수정하여 사용)
-- 사용 라이브러리: 'react-slick'(슬라이더 기능)
+- 기술 스택<br>
+  <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> 
+  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> 
+  <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
+  <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"> 
+- 코드 포맷팅<br>
+  <img src="https://img.shields.io/badge/prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black"> 
+  <img src="https://img.shields.io/badge/eslint-4B32C3?style=for-the-badge&logo=eslint&logoColor=black">
+- 기타<br>
+  <img src="https://img.shields.io/badge/discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+  <img src="https://img.shields.io/badge/kakaotalk-FFCD00?style=for-the-badge&logo=kakaotalk&logoColor=black">
+  <img src="https://img.shields.io/badge/notion-000000?style=for-the-badge&logo=notion&logoColor=white">
+  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
+- 라이브러리<br>
+'react-slick'(슬라이더 기능)
 <br><br>
 
 ### 프로젝트 구조
