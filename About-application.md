@@ -1,5 +1,5 @@
 # 각 페이지 소개
-### 🔗 [배포 링크](https://fandom-k-fe08-part2-team3.netlify.app/)입니다.<br>
+🔗 [배포 링크](https://fandom-k-fe08-part2-team3.netlify.app/)입니다.<br>
 모든 페이지는 반응형으로 구현하였습니다. (PC, 태블릿, 모바일)
 <br><br>
 
@@ -24,7 +24,7 @@
 - 로컬 스토리지에 내가 관심 있는 아이돌을 저장
 <br>
 
-# Demo video
-데모 영상을 시청하려면 아래의 이미지를 클릭해주세요.<br>
+# 시연 영상
+시연 영상을 시청하려면 아래의 이미지를 클릭해주세요.<br>
 [<img width="400" alt="image" src="https://github.com/user-attachments/assets/145cb135-b797-46a7-be8a-d5b544dfa55c">
 ](https://youtu.be/Um7P8YDnfhs)
